@@ -1,10 +1,10 @@
 import streamlit as st
 from backend import analyze_text
 
-st.title("Cloud AI — Simple Demo")
+st.title("Cloud AI App")
 
-user_input = st.text_area("Enter your text")
+user_question = st.text_input("Ask anything:")
 
-if st.button("Analyze"):
-    result = analyze_text(user_input)
-    st.write(result)
+if st.button("Submit"):
+    answer = analyze_text(user_question)
+    st.write(answer)
